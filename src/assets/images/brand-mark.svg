@@ -1,0 +1,42 @@
+<svg width="332" height="92" viewBox="0 0 332 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="badgeGlow" x1="16" y1="12" x2="76" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FFF9"/>
+      <stop offset="1" stop-color="#E8F8EC"/>
+    </linearGradient>
+    <linearGradient id="accentStroke" x1="24" y1="18" x2="66" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#166534"/>
+    </linearGradient>
+    <filter id="softShadow" x="0" y="0" width="96" height="92" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="6"/>
+      <feGaussianBlur stdDeviation="6"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0862745 0 0 0 0 0.396078 0 0 0 0 0.203922 0 0 0 0.18 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+    <linearGradient id="wordAccent" x1="104" y1="74" x2="198" y2="74" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#FF7A00"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <rect x="12" y="10" width="72" height="72" rx="22" fill="url(#badgeGlow)"/>
+    <rect x="12.75" y="10.75" width="70.5" height="70.5" rx="21.25" stroke="#166534" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+
+  <path d="M28 58V40.2C28 26.8347 38.8347 16 52.2 16H55.8C69.1653 16 80 26.8347 80 40.2V58" stroke="#0E2A18" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M36.5 58V42.8C36.5 33.5216 44.0216 26 53.3 26H54.7C63.9784 26 71.5 33.5216 71.5 42.8V58" stroke="url(#accentStroke)" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M44.5 58V39.5" stroke="#0E2A18" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M63.5 58V39.5" stroke="#0E2A18" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M44.5 47.5H63.5" stroke="#FF7A00" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="69.5" cy="24.5" r="4.5" fill="#FF7A00"/>
+
+  <text x="104" y="41" fill="#0C1E13" font-family="Sora, Plus Jakarta Sans, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="0.18em">HENGTAI</text>
+  <text x="104" y="61" fill="#4C6B57" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.34em">PREMIUM MARKET DISTRICT</text>
+  <path d="M104 72H198" stroke="url(#wordAccent)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M208 72H320" stroke="#166534" stroke-opacity="0.12" stroke-width="4" stroke-linecap="round"/>
+</svg>
