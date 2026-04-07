@@ -43,7 +43,7 @@ function App() {
   const [selectedInterest, setSelectedInterest] = useState('');
 
   useEffect(() => {
-    const hasShown = window.sessionStorage.getItem('hengtai-exit-modal-shown');
+    const hasShown = window.sessionStorage.getItem('jaxonbozor-exit-modal-shown');
 
     if (hasShown) {
       return undefined;
@@ -52,7 +52,7 @@ function App() {
     const handleMouseOut = (event) => {
       if (event.clientY > 12) return;
 
-      window.sessionStorage.setItem('hengtai-exit-modal-shown', 'true');
+      window.sessionStorage.setItem('jaxonbozor-exit-modal-shown', 'true');
       setIsExitOpen(true);
       trackEvent('exit_intent_open');
     };
@@ -120,8 +120,8 @@ function App() {
           <LeadCtaSection
             id="repeat-cta"
             eyebrow="Hoziroq qaror"
-            title="Bugun qaror qilsangiz, ertaga foydani o‘zingiz boshqarasiz"
-            description="Eng ko‘rinadigan joylar birinchi tanlanadi. Bozor ishga tushganidan keyin emas, eng yaxshi nuqtalar hali bo‘sh paytda kirish foydaliroq."
+            title="Bugun qaror qilsangiz, ertaga foydani o'zingiz boshqarasiz"
+            description="Eng ko'rinadigan joylar birinchi tanlanadi. Bozor ishga tushishini kutish emas, yaxshi nuqtani hozir olish foydaliroq."
             source="mid-cta-form"
             buttonLabel="Hoziroq joy band qiling"
             points={urgencyPoints}
@@ -133,16 +133,16 @@ function App() {
           <LeadCtaSection
             id="contact-form"
             eyebrow="Final CTA"
-            title="Siz ijarada ishlaysizmi yoki o‘zingiz uchun?"
-            description="Ism, telefon va qiziqayotgan kv.m yoki blokni qoldiring. Savdo bo‘limi sizga mos variant, to‘lov rejasi va bron tartibini bir qo‘ng‘iroqda tushuntiradi."
+            title="Siz ijarada ishlaysizmi yoki o'zingiz uchun?"
+            description="Ism, telefon va qiziqayotgan kv.m yoki blokni qoldiring. Savdo bo'limi sizga mos variant, to'lov rejasi va bron tartibini bir qo'ng'iroqda tushuntiradi."
             source="final-form"
             buttonLabel="Joy band qilish"
             showInterest
             initialInterest={selectedInterest}
             points={[
-              'Kv.m bo‘yicha aniq variantlar',
-              'Boshlang‘ich to‘lov va oylik hisob-kitob',
-              'Band qilish va hujjatlar bo‘yicha tushuntirish',
+              "Kv.m bo'yicha aniq variantlar",
+              "Boshlang'ich to'lov va oylik hisob-kitob",
+              "Band qilish va hujjatlar bo'yicha tushuntirish",
             ]}
           />
         </main>

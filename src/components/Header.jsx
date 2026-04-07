@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Menu, Phone, X } from 'lucide-react';
 
 function Header({
@@ -9,23 +9,53 @@ function Header({
   onNavigate,
 }) {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
+  const lastScrollYRef = useRef(0);
+  const frameRef = useRef(0);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 18);
+    const updateHeader = () => {
+      const currentScrollY = window.scrollY;
+      const delta = currentScrollY - lastScrollYRef.current;
+
+      setIsScrolled(currentScrollY > 18);
+
+      if (isMenuOpen || currentScrollY <= 24) {
+        setIsVisible(true);
+      } else if (delta < -6) {
+        setIsVisible(true);
+      } else if (delta > 10 && currentScrollY > 120) {
+        setIsVisible(false);
+      }
+
+      lastScrollYRef.current = currentScrollY;
+      frameRef.current = 0;
     };
 
-    handleScroll();
+    const handleScroll = () => {
+      if (frameRef.current) return;
+
+      frameRef.current = window.requestAnimationFrame(updateHeader);
+    };
+
+    lastScrollYRef.current = window.scrollY;
+    updateHeader();
     window.addEventListener('scroll', handleScroll, { passive: true });
 
     return () => {
       window.removeEventListener('scroll', handleScroll);
+
+      if (frameRef.current) {
+        window.cancelAnimationFrame(frameRef.current);
+      }
     };
-  }, []);
+  }, [isMenuOpen]);
 
   return (
     <header
-      className={`sticky top-0 z-50 border-b backdrop-blur-xl transition-all duration-300 ${
+      className={`sticky top-0 z-50 border-b backdrop-blur-xl will-change-transform transition-[transform,opacity,background-color,box-shadow,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transform-none motion-reduce:transition-none ${
+        isVisible ? 'translate-y-0 opacity-100' : 'pointer-events-none -translate-y-[calc(100%+0.75rem)] opacity-0'
+      } ${
         isScrolled
           ? 'border-black/10 bg-sand-100/95 shadow-[0_18px_44px_rgba(17,17,17,0.08)]'
           : 'border-transparent bg-sand-100/82'

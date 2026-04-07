@@ -29,7 +29,7 @@ function ExitIntentModal({ open, onClose }) {
         <button
           type="button"
           onClick={onClose}
-          className="absolute right-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-full border border-black/10 bg-sand-200 text-forest-950"
+          className="absolute right-4 top-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full border border-black/10 bg-sand-200 text-forest-950 shadow-[0_10px_24px_rgba(17,17,17,0.12)] transition hover:bg-white"
           aria-label="Modalni yopish"
         >
           <X size={16} />
@@ -37,11 +37,12 @@ function ExitIntentModal({ open, onClose }) {
 
         <LeadFormCard
           compact
+          surface={false}
           title="Ketishdan oldin joyni band qiling"
-          subtitle="Raqamingizni qoldiring, savdo menejeri eng mos blok bo‘yicha qayta bog‘lanadi."
+          subtitle="Raqamingizni qoldiring, savdo menejeri eng mos blok bo'yicha qayta bog'lanadi."
           source="exit-intent"
-          buttonLabel="Menejer bilan bog‘lanish"
-          className="border-0 bg-transparent p-0 shadow-none"
+          buttonLabel="Menejer bilan bog'lanish"
+          className="pr-12"
           onSuccess={onClose}
         />
       </div>
