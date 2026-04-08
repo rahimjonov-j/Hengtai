@@ -92,7 +92,7 @@ function Hero({ heroImage, heroBadges, heroMetrics }) {
 
             <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
               <a href="#contact-form" className="primary-button w-full">
-                Joyni bron qilish
+                Joyni band qilish
                 <ArrowRight size={16} />
               </a>
               <a

@@ -9,9 +9,6 @@ import SolutionSection from './components/SolutionSection';
 import TrustSection from './components/TrustSection';
 import NumbersSection from './components/NumbersSection';
 import InfrastructureFunnelSection from './components/InfrastructureFunnelSection';
-import PricingSection from './components/PricingSection';
-import CalculatorSection from './components/CalculatorSection';
-import PromotionsSection from './components/PromotionsSection';
 import LocationSection from './components/LocationSection';
 import FaqSection from './components/FaqSection';
 import StickyLeadBar from './components/StickyLeadBar';
@@ -25,8 +22,6 @@ import {
   navigationItems,
   numbers,
   painPoints,
-  pricingCards,
-  promotionItems,
   solutionBullets,
   trustPoints,
   urgencyPoints,
@@ -40,7 +35,6 @@ import { trackEvent } from './lib/analytics';
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isExitOpen, setIsExitOpen] = useState(false);
-  const [selectedInterest, setSelectedInterest] = useState('');
 
   useEffect(() => {
     const hasShown = window.sessionStorage.getItem('jaxonbozor-exit-modal-shown');
@@ -69,15 +63,6 @@ function App() {
   const handleOpenModal = () => {
     setIsExitOpen(true);
     trackEvent('sticky_cta_open');
-  };
-
-  const handleReserveFromCalculator = (interest) => {
-    setSelectedInterest(interest);
-    const formSection = document.getElementById('contact-form');
-
-    if (formSection) {
-      formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
   };
 
   return (
@@ -112,18 +97,15 @@ function App() {
           />
           <NumbersSection numbers={numbers} />
           <InfrastructureFunnelSection infrastructureItems={infrastructureItems} />
-          <PricingSection pricingCards={pricingCards} />
-          <CalculatorSection onReserve={handleReserveFromCalculator} />
-          <PromotionsSection promotionItems={promotionItems} />
           <LocationSection contactInfo={contactInfo} />
 
           <LeadCtaSection
             id="repeat-cta"
             eyebrow="Hoziroq qaror"
             title="Bugun qaror qilsangiz, ertaga foydani o'zingiz boshqarasiz"
-            description="Eng ko'rinadigan joylar birinchi tanlanadi. Bozor ishga tushishini kutish emas, yaxshi nuqtani hozir olish foydaliroq."
+            description="Eng ko'rinadigan joylar birinchi tanlanadi. Bozor ishga tushishini kutgandan ko'ra, yaxshi nuqtani hozir olish foydaliroq."
             source="mid-cta-form"
-            buttonLabel="Hoziroq joy band qiling"
+            buttonLabel="Hoziroq joyni band qiling"
             points={urgencyPoints}
             dark
           />
@@ -132,13 +114,11 @@ function App() {
 
           <LeadCtaSection
             id="contact-form"
-            eyebrow="Final CTA"
+            eyebrow="Yakuniy qadam"
             title="Siz ijarada ishlaysizmi yoki o'zingiz uchun?"
-            description="Ism, telefon va qiziqayotgan kv.m yoki blokni qoldiring. Savdo bo'limi sizga mos variant, to'lov rejasi va bron tartibini bir qo'ng'iroqda tushuntiradi."
+            description="Ism va telefon qoldiring. Savdo bo'limi sizga mos variant, to'lov rejasi va joyni band qilish tartibini bir qo'ng'iroqda tushuntiradi."
             source="final-form"
-            buttonLabel="Joy band qilish"
-            showInterest
-            initialInterest={selectedInterest}
+            buttonLabel="Joyni band qilish"
             points={[
               "Kv.m bo'yicha aniq variantlar",
               "Boshlang'ich to'lov va oylik hisob-kitob",

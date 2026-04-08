@@ -1,14 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
 import Reveal from './Reveal';
 
+const COUNTDOWN_DURATION_MS = (5 * 60 + 40) * 60 * 1000;
+
 function getDeadline() {
-  const now = new Date();
-  const deadline = new Date(now);
-  const day = now.getDay();
-  const daysUntilSunday = day === 0 ? 7 : 7 - day;
-  deadline.setDate(now.getDate() + daysUntilSunday);
-  deadline.setHours(23, 59, 59, 999);
-  return deadline;
+  return new Date(Date.now() + COUNTDOWN_DURATION_MS);
 }
 
 function getTimeLeft(deadline) {
@@ -48,7 +44,7 @@ function CountdownBar() {
                 Cheklangan vaqt
               </p>
               <p className="mt-2 max-w-[18rem] text-[16px] font-semibold leading-6 text-forest-950 md:max-w-none md:text-[18px]">
-                Ustuvor tanlov oynasi yopilishiga oz vaqt qoldi
+                Maxsus takliflardan foydalanish uchun oz vaqt qoldi!
               </p>
             </div>
 

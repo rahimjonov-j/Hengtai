@@ -1,6 +1,6 @@
 function Footer({ phoneNumber, brandMark }) {
   return (
-    <footer className="section-shell border-t border-black/10 py-8 pb-28 md:py-10 md:pb-10">
+    <footer id="site-footer" className="section-shell border-t border-black/10 py-8 pb-28 md:py-10 md:pb-10">
       <div className="rounded-[28px] border border-black/10 bg-white px-5 py-6 text-center shadow-soft md:flex md:items-center md:justify-between md:px-6 md:text-left">
         <img
           src={brandMark}

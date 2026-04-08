@@ -97,7 +97,7 @@ function Header({
 
         <a
           href="#contact-form"
-          aria-label="Joyni bron qilish"
+          aria-label="Joyni band qilish"
           className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-[18px] border border-forest-700 bg-forest-700 text-white shadow-[0_14px_34px_rgba(34,197,94,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-forest-800 hover:border-forest-800 md:hidden ${
             isScrolled ? 'scale-[0.96]' : 'scale-100'
           }`}
@@ -112,7 +112,7 @@ function Header({
           }`}
         >
           <Phone size={16} />
-          Joyni bron qilish
+          Joyni band qilish
         </a>
 
         <button
@@ -149,7 +149,7 @@ function Header({
               className="primary-button mt-1 w-full"
             >
               <Phone size={16} />
-              Joyni bron qilish
+              Joyni band qilish
             </a>
           </nav>
         </div>

@@ -11,7 +11,7 @@ function TrustSection({ videoSrc, posterSrc, trustPoints }) {
             <SectionTitle
               eyebrow="Ishonch"
               title="Bu loyiha real va allaqachon talab uyg'otmoqda"
-              description="Shubhani kamaytiradigan eng kuchli narsa bu real ko'rinish, real progress va kuchli investor ishtirokidir."
+              description="Shubhani kamaytiradigan eng kuchli omil bu real ko'rinish, amaldagi jarayon va kuchli investor ishtirokidir."
             />
           </Reveal>
         </div>

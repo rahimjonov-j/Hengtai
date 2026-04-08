@@ -138,7 +138,7 @@ function CalculatorSection({ onReserve }) {
               </div>
 
               <button type="button" onClick={handleReserve} className="primary-button cta-attention mt-5 w-full">
-                Shu parametr bilan joy band qilish
+                Shu parametr bilan joyni band qilish
                 <ArrowRight size={16} />
               </button>
             </div>

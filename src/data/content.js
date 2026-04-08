@@ -2,7 +2,7 @@ export const navigationItems = [
   { label: 'Loyiha', href: '#project' },
   { label: 'Afzalliklar', href: '#advantages' },
   { label: 'Nega hozir', href: '#why-now' },
-  { label: 'Bron', href: '#contact-form' },
+  { label: "Band qilish", href: '#contact-form' },
 ];
 
 export const heroBadges = [
@@ -187,7 +187,7 @@ export const contactDetails = [
   {
     label: 'Telefon',
     value: '+998 (90) 000-00-00',
-    hint: "Joyni bron qilish va batafsil ma'lumot uchun tezkor aloqa",
+    hint: "Joyni band qilish va batafsil ma'lumot uchun tezkor aloqa",
   },
   {
     label: 'Manzil',
@@ -197,7 +197,7 @@ export const contactDetails = [
   {
     label: 'Ish vaqti',
     value: 'Har kuni, 09:00 - 19:00',
-    hint: "Ko'rik va bron uchun oldindan bog'lanish tavsiya etiladi",
+    hint: "Ko'rik va joyni band qilish uchun oldindan bog'lanish tavsiya etiladi",
   },
 ];
 

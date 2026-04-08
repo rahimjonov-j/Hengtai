@@ -17,7 +17,7 @@ function ExitIntentModal({ open, onClose }) {
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-[80] flex items-end justify-center bg-[#08110b]/72 p-4 backdrop-blur-sm md:items-center">
+    <div className="fixed inset-0 z-[80] flex items-center justify-center overflow-y-auto bg-[#08110b]/72 p-4 backdrop-blur-sm">
       <button
         type="button"
         onClick={onClose}
@@ -39,7 +39,7 @@ function ExitIntentModal({ open, onClose }) {
           compact
           surface={false}
           title="Ketishdan oldin joyni band qiling"
-          subtitle="Raqamingizni qoldiring, savdo menejeri eng mos blok bo'yicha qayta bog'lanadi."
+          subtitle="Raqamingizni qoldiring. Savdo menejeri eng mos blok bo'yicha tez orada bog'lanadi."
           source="exit-intent"
           buttonLabel="Menejer bilan bog'lanish"
           className="pr-12"

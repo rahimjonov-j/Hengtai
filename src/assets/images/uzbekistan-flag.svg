@@ -1,0 +1,19 @@
+<svg width="72" height="48" viewBox="0 0 72 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="72" height="48" rx="8" fill="white"/>
+  <path d="M0 0H72V16H0V0Z" fill="#1EB5E9"/>
+  <path d="M0 16H72V18H0V16Z" fill="#D61F26"/>
+  <path d="M0 18H72V30H0V18Z" fill="white"/>
+  <path d="M0 30H72V32H0V30Z" fill="#D61F26"/>
+  <path d="M0 32H72V48H0V32Z" fill="#1DA64A"/>
+  <path d="M12 11C14.7614 11 17 8.76142 17 6C17 3.23858 14.7614 1 12 1C9.23858 1 7 3.23858 7 6C7 8.76142 9.23858 11 12 11Z" fill="white"/>
+  <path d="M14 11C16.2091 11 18 9.20914 18 7C18 4.79086 16.2091 3 14 3C11.7909 3 10 4.79086 10 7C10 9.20914 11.7909 11 14 11Z" fill="#1EB5E9"/>
+  <circle cx="22" cy="5" r="1" fill="white"/>
+  <circle cx="26" cy="5" r="1" fill="white"/>
+  <circle cx="30" cy="5" r="1" fill="white"/>
+  <circle cx="24" cy="8" r="1" fill="white"/>
+  <circle cx="28" cy="8" r="1" fill="white"/>
+  <circle cx="32" cy="8" r="1" fill="white"/>
+  <circle cx="22" cy="11" r="1" fill="white"/>
+  <circle cx="26" cy="11" r="1" fill="white"/>
+  <circle cx="30" cy="11" r="1" fill="white"/>
+</svg>

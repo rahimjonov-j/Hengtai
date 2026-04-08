@@ -65,11 +65,13 @@ function SalesHero({ heroVideo, heroPoster, heroHighlights }) {
             </Reveal>
 
             <Reveal delay={160}>
-              <h1 className="mt-4 max-w-[18rem] text-[34px] font-bold leading-[0.96] tracking-[-0.05em] text-white xs:max-w-[20rem] xs:text-[40px] md:max-w-[40rem] md:text-[54px] lg:text-[62px]">
+              <h1 className="mt-4 max-w-[20rem] text-[32px] font-bold leading-[0.96] tracking-[-0.05em] text-white xs:max-w-[22rem] xs:text-[40px] md:max-w-[40rem] md:text-[54px] lg:text-[62px]">
                 <span className="block">Farg'onadagi</span>
                 <span className="block">eng katta</span>
-                <span className="block">JAXON</span>
-                <span className="block">BOZOR</span>
+                <span className="hero-title-lockup">
+                  <span className="hero-title-inline">JAHON BOZOR</span>
+                  <span className="hero-title-rail" aria-hidden="true" />
+                </span>
               </h1>
             </Reveal>
 
@@ -83,8 +85,8 @@ function SalesHero({ heroVideo, heroPoster, heroHighlights }) {
             <div className="mt-6 grid gap-3 sm:grid-cols-3">
               {[
                 'Xitoy investorlari ishtirokida',
-                'Joylarning 30% qismi band',
-                'Savdo bo\'limi tezkor aloqada',
+                "Joylarning 30 foizi band qilingan",
+                "Savdo bo'limi tez orada bog'lanadi",
               ].map((item, index) => (
                 <Reveal key={item} delay={300 + index * 90}>
                   <div className="rounded-[22px] border border-white/14 bg-[rgba(10,24,15,0.42)] p-3 text-[12px] leading-5 text-white/92 shadow-[0_16px_34px_rgba(4,12,8,0.22)] backdrop-blur-md">
@@ -97,10 +99,10 @@ function SalesHero({ heroVideo, heroPoster, heroHighlights }) {
 
           <Reveal delay={220}>
             <LeadFormCard
-              title="Joy band qilish"
-              subtitle="Ism va telefon qoldiring. Savdo menejeri sizga mos blok bo'yicha qayta aloqaga chiqadi."
+              title="Joyni band qilish"
+              subtitle="Ism va telefon qoldiring. Savdo menejeri sizga mos blok bo'yicha tez orada bog'lanadi."
               source="hero-form"
-              buttonLabel="Joy band qilish"
+              buttonLabel="Joyni band qilish"
               buttonClassName="cta-attention"
               className="mt-2 border-white/12 bg-white/95 lg:mt-0"
             />

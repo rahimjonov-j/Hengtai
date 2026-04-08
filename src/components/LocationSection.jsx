@@ -31,8 +31,8 @@ function LocationSection({ contactInfo }) {
           <Reveal>
             <SectionTitle
               eyebrow="Lokatsiya"
-              title="Lokatsiya qiymati ham savdo uchun ishlaydi"
-              description="Farg'ona hududidagi strategik joylashuv, transport qulayligi va savdo bo'limi aloqasi shu yerda jamlangan."
+              title="Lokatsiya savdo qiymatini ham belgilaydi"
+              description="Farg'ona hududidagi strategik joylashuv, transport qulayligi va savdo bo'limi bilan aloqa shu yerda jamlangan."
             />
           </Reveal>
         </div>
@@ -41,7 +41,7 @@ function LocationSection({ contactInfo }) {
           <Reveal>
             <div className="overflow-hidden rounded-[26px] border border-black/10 bg-sand-200">
               <iframe
-                title="JAXON BOZOR lokatsiyasi"
+                title="JAHON BOZOR lokatsiyasi"
                 src={contactInfo.mapEmbed}
                 className="h-[320px] w-full border-0 md:h-[100%] md:min-h-[420px]"
                 loading="lazy"

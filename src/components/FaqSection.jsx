@@ -14,7 +14,7 @@ function FaqSection({ faqItems }) {
             <SectionTitle
               eyebrow="FAQ"
               title="Eng ko'p beriladigan savollar"
-              description="Mijoz ichida qoladigan asosiy savollar shu yerning o'zida yopiladi."
+              description="Mijozlarda tug'iladigan asosiy savollarga shu yerning o'zida javob topasiz."
             />
           </Reveal>
         </div>

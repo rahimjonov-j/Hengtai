@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { CheckCircle2, LoaderCircle, SendHorizonal } from 'lucide-react';
 import SectionTitle from './SectionTitle';
+import PhonePrefixBadge from './PhonePrefixBadge';
+import { formatUzPhoneInput, isValidUzPhone } from '../lib/phone';
 
 const initialForm = {
   fullName: '',
@@ -17,10 +19,11 @@ function ContactForm({ activityOptions }) {
 
   const handleChange = (event) => {
     const { name, value } = event.target;
+    const nextValue = name === 'phone' ? formatUzPhoneInput(value) : value;
 
     setFormData((current) => ({
       ...current,
-      [name]: value,
+      [name]: nextValue,
     }));
 
     setErrors((current) => ({
@@ -38,7 +41,7 @@ function ContactForm({ activityOptions }) {
 
     if (!formData.phone.trim()) {
       nextErrors.phone = "Telefon raqami majburiy.";
-    } else if (!/^\+?\d[\d\s()-]{8,}$/.test(formData.phone.trim())) {
+    } else if (!isValidUzPhone(formData.phone)) {
       nextErrors.phone = "Telefon raqamini to'g'ri formatda kiriting.";
     }
 
@@ -70,7 +73,7 @@ function ContactForm({ activityOptions }) {
 
     setSubmissionState('success');
     setFeedbackMessage(
-      "So'rovingiz qabul qilindi. Menejer sizga mos blok va bron tartibi bo'yicha bog'lanadi.",
+      "So'rovingiz qabul qilindi. Menejer sizga mos blok va joyni band qilish tartibi bo'yicha bog'lanadi.",
     );
     setFormData(initialForm);
   };
@@ -80,9 +83,9 @@ function ContactForm({ activityOptions }) {
       <div className="surface-panel overflow-hidden">
         <div className="border-b border-black/10 px-5 py-6 md:px-6 md:py-7">
           <SectionTitle
-            eyebrow="Bron"
-            title="Joyni bron qilish uchun ma'lumot qoldiring"
-            description="Qisqa formani yuboring. Biz sizga mos blok, narx va bron tartibi bo'yicha aloqaga chiqamiz."
+            eyebrow="Band qilish"
+            title="Joyni band qilish uchun ma'lumot qoldiring"
+            description="Qisqa formani yuboring. Biz sizga mos blok, narx va joyni band qilish tartibi bo'yicha bog'lanamiz."
           />
         </div>
 
@@ -109,16 +112,21 @@ function ContactForm({ activityOptions }) {
 
             <label className="block">
               <span className="mb-2 block text-[13px] font-semibold text-forest-950">
-                Telefon raqam
+                Telefon raqami
               </span>
-              <input
-                type="tel"
-                name="phone"
-                value={formData.phone}
-                onChange={handleChange}
-                placeholder="+998 (90) 123-45-67"
-                className="w-full rounded-[18px] border border-black/10 bg-sand-100 px-4 py-3.5 text-[14px] text-forest-950 outline-none transition placeholder:text-black/35 focus:border-forest-700/35"
-              />
+              <div className="flex items-center gap-3 rounded-[18px] border border-black/10 bg-sand-100 px-4 py-3.5 transition focus-within:border-forest-700/35">
+                <PhonePrefixBadge />
+                <input
+                  type="tel"
+                  name="phone"
+                  inputMode="numeric"
+                  autoComplete="tel-national"
+                  maxLength={12}
+                  value={formData.phone}
+                  onChange={handleChange}
+                  className="min-w-0 flex-1 bg-transparent text-[14px] text-forest-950 outline-none placeholder:text-black/35"
+                />
+              </div>
               {errors.phone ? (
                 <span className="mt-2 block text-xs text-[#c96a50]">
                   {errors.phone}
@@ -179,7 +187,7 @@ function ContactForm({ activityOptions }) {
               ) : (
                 <>
                   <SendHorizonal size={16} />
-                  Joyni bron qilish
+                  Joyni band qilish
                 </>
               )}
             </button>

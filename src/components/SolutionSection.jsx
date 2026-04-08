@@ -9,7 +9,7 @@ function SolutionSection({ showcaseItems, solutionBullets }) {
           <SectionTitle
             eyebrow="Yechim"
             title="Endi o'z do'koningizga ega bo'ling"
-            description="JAXON BOZOR savdo joyi bilan birga oqim, logistika va o'sish imkoniyatini beradi."
+            description="JAHON BOZOR savdo joyi bilan birga oqim, logistika va o'sish imkoniyatini beradi."
           />
 
           <div className="mt-5 grid gap-3">

@@ -1,8 +1,6 @@
 export const navigationItems = [
   { label: 'Imkoniyat', href: '#pain' },
   { label: 'Ishonch', href: '#trust' },
-  { label: 'Narx', href: '#pricing' },
-  { label: 'Hisoblash', href: '#calculator' },
   { label: 'FAQ', href: '#faq' },
 ];
 
@@ -20,15 +18,15 @@ export const painPoints = [
 ];
 
 export const solutionBullets = [
-  "JAXON BOZOR savdo joyi bilan birga oqim va logistika ham beradi.",
+  "JAHON BOZOR savdo joyi bilan birga oqim va logistika ham beradi.",
   "Kichik biznes, oilaviy savdo va investor uchun mos format.",
   "Bir joyda ko'rinish, aylanma va o'sish imkoniyati jamlangan.",
 ];
 
 export const trustPoints = [
-  'Xitoy investorlari ishtirokidagi yirik loyiha.',
-  "Joylarning 30% qismi allaqachon band qilingan.",
-  "Qurilish va savdo bloklari real video orqali ko'rinadi.",
+  'HENGTAI Group ishtirokidagi yirik xalqaro loyiha.',
+  "Joylarning qariyb 30 foizi allaqachon band qilingan.",
+  "Qurilish va savdo jarayonini real videolar orqali onlayn kuzatib borishingiz mumkin.",
 ];
 
 export const numbers = [
@@ -81,43 +79,10 @@ export const infrastructureItems = [
   },
 ];
 
-export const pricingCards = [
-  {
-    title: 'Narx diapazoni',
-    value: '$1200 - $2300',
-    description: "Do'kon joylashuvi va blokiga qarab kv.m narx oralig'i.",
-  },
-  {
-    title: "Muddatli to'lov",
-    value: "Bo'lib to'lash",
-    description: "Boshlang'ich to'lovdan keyin qulay oyma-oy to'lov modeli.",
-  },
-  {
-    title: 'Chegirma va bonus',
-    value: 'Tanlangan bloklar',
-    description: "Erta qaror bergan xaridorlar uchun qo'shimcha ustunliklar mavjud.",
-  },
-];
-
 export const urgencyPoints = [
   "Eng ko'rinadigan bloklar birinchi tanlanadi.",
   'Narxlar keyingi bosqichlarda oshib boradi.',
   'Bugun tanlash imkoniyati kengroq.',
-];
-
-export const promotionItems = [
-  {
-    title: 'Erta tanlov bonusi',
-    description: "Oqimi kuchli qatorlar va ko'rinadigan bloklarni hozir tanlash mumkin.",
-  },
-  {
-    title: "Muddatli to'lov qulayligi",
-    description: "Boshlang'ich to'lov bilan joy band qilib, qolganini bo'lib to'lash imkoni.",
-  },
-  {
-    title: 'Oldindan bron',
-    description: "Savdo boshlanishidan oldin blokni bron qilish sizga afzallik beradi.",
-  },
 ];
 
 export const faqItems = [

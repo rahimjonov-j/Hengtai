@@ -48,13 +48,13 @@ function CTASection({ lossItems }) {
             Siz ijarada ishlaysizmi yoki o'zingiz uchun?
           </h2>
           <p className="mt-3 max-w-[20rem] text-[14px] leading-6 text-white/76 md:max-w-[34rem] md:text-[15px] md:leading-7">
-            HENGTAIda joyni bugun bron qilsangiz, ertaga savdoni o'zingiz
+            JAHON BOZORda joyni bugun band qilsangiz, ertaga savdoni o'zingiz
             nazorat qiladigan nuqtadan boshlaysiz.
           </p>
 
           <div className="mt-5 grid gap-3 xs:grid-cols-2 md:max-w-[420px]">
             <a href="#contact-form" className="primary-button w-full">
-              Joyni bron qilish
+              Joyni band qilish
               <ArrowRight size={16} />
             </a>
             <a
